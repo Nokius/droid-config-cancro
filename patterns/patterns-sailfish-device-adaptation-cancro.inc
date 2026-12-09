@@ -49,6 +49,9 @@ Requires: mce-plugin-libhybris
 # USB mode controller
 Requires: usb-moded
 
+# Modem: Android 5.1 base talks to rild via socket, needs the legacy RIL plugin
+Requires: ofono-ril-plugin
+
 # hammerhead, grouper, and maguro use this in scripts, so include for all
 Requires: rfkill
 
