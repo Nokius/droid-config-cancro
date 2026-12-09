@@ -1,0 +1,14 @@
+[Unit]
+Description=Feed hardware RNG into kernel entropy pool
+DefaultDependencies=no
+ConditionPathExists=/dev/hwrng
+Before=sysinit.target dbus.socket dbus.service
+Conflicts=shutdown.target
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/bin/droid/hwrng-feed.py
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=sysinit.target

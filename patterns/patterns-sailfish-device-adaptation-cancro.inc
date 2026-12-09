@@ -52,6 +52,9 @@ Requires: usb-moded
 # Modem: Android 5.1 base talks to rild via socket, needs the legacy RIL plugin
 Requires: ofono-ril-plugin
 
+# hwrng-feed.service: seeds the entropy pool from msm_rng (kernel 3.4)
+Requires: python3-base
+
 # hammerhead, grouper, and maguro use this in scripts, so include for all
 Requires: rfkill
 
