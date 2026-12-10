@@ -4,8 +4,8 @@ Requires: patterns-sailfish-device-configuration-common-cancro
 Requires: patterns-sailfish-device-adaptation-cancro
 # For devices with cellular modem. Those without one, please comment out:
 Requires: patterns-sailfish-cellular-apps
-# Early stages of porting benefit from these:
-Requires: patterns-sailfish-device-tools
+# Release image: porting/R&D tools (patterns-sailfish-device-tools) dropped,
+# they force USB developer mode and pull in jolla-rnd-device.
 
 Requires: sailfish-content-graphics-z%{icon_res}
 
