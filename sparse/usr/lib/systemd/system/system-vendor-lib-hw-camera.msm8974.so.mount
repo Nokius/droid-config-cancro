@@ -1,0 +1,14 @@
+[Unit]
+Description=Sailfish camera wrapper (video capped at 1080p)
+RequiresMountsFor=/system
+Before=droid-hal-init.service
+ConditionPathExists=/usr/libexec/droid-hybris/system/lib/hw/camera.msm8974.so
+
+[Mount]
+What=/usr/libexec/droid-hybris/system/lib/hw/camera.msm8974.so
+Where=/system/vendor/lib/hw/camera.msm8974.so
+Type=none
+Options=bind,ro
+
+[Install]
+WantedBy=local-fs.target
