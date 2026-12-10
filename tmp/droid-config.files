@@ -50,6 +50,7 @@
 /usr/lib/sysctl.d/ipv4-settings.conf
 /usr/lib/sysctl.d/ipv6-settings.conf
 /usr/lib/tmpfiles.d/droid-hal.conf
+/init_disable_telnet
 /charger
 /d
 /var/lib/environment/compositor/droid-hal-device.conf
@@ -77,13 +78,16 @@
 /usr/bin/droid/droid-hcismd-up.sh
 /usr/lib/qt5/plugins/feedback/qtfeedback-cancro.ini
 /usr/lib/systemd/system/droid-hcismd-up.service
+/usr/lib/systemd/system/systemd-sysctl.service.d/50-cancro-pid-max.conf
 /usr/lib/systemd/system/droid-fm-up.service
 /usr/lib/systemd/system/sysinit.target.wants/hwrng-feed.service
+/usr/lib/systemd/system/system-vendor-lib-hw-camera.msm8974.so.mount
 /usr/lib/systemd/system/basic.target.wants/wifi-module-load.service
 /usr/lib/systemd/system/wifi-module-load.service
 /usr/lib/systemd/system/bluetooth.service.wants/droid-hcismd-up.service
 /usr/lib/systemd/system/bluetooth.service.wants/droid-fm-up.service
 /usr/lib/systemd/system/hwrng-feed.service
+/usr/lib/systemd/system/local-fs.target.wants/system-vendor-lib-hw-camera.msm8974.so.mount
 /usr/lib/modules-load.d/bluetooth-backports.conf
 /usr/share/csd/settings.d/hw-settings.ini
 /usr/share/ngfd/plugins.d/ngf-vibra-cancro.ini

@@ -6,6 +6,11 @@ Requires: patterns-sailfish-device-adaptation-cancro
 Requires: patterns-sailfish-cellular-apps
 # Release image: porting/R&D tools (patterns-sailfish-device-tools) dropped,
 # they force USB developer mode and pull in jolla-rnd-device.
+# Keep the two runtime pieces it used to provide:
+# busybox-static is used by droid-hal's /init-debug at every boot,
+# zypper is needed by the image kickstart and for package management.
+Requires: busybox-static
+Requires: zypper
 
 Requires: sailfish-content-graphics-z%{icon_res}
 
